@@ -1,0 +1,11 @@
+@font-face {
+  font-family: 'RubikOne';
+  src: url('./assets/font/RubikOne-Regular.ttf') format('truetype');
+}
+
+body {
+  color: white;
+  background-color: rgba(27, 25, 25, 1);
+  font-family: RubikOne;
+}
+
